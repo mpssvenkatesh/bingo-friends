@@ -1,0 +1,6 @@
+{
+  "hosting": {
+    "public": "bingo-online",
+    "ignore": ["**/.*", "**/node_modules/**", "README.md", "database.rules.json"]
+  }
+}
